@@ -6,9 +6,9 @@ Waternet is a multiplatform puzzle game written for old consoles and handhelds l
 ## Screenshots
 The browser build, at twice the game's own 128x128:
 
-| Title screen | In game |
-| --- | --- |
-| ![Waternet title screen](metadata/screenshots/title.png) | ![Waternet in game](metadata/screenshots/ingame.png) |
+| Title screen | In game | Box art |
+| --- | --- | --- |
+| ![Waternet title screen](metadata/screenshots/title.png) | ![Waternet in game](metadata/screenshots/ingame.png) | <img src="metadata/boxart.png" alt="Waternet box art" width="256"> |
 
 ## Game Features:
 - 3 Game modes (Rotate, Slide, RoSlid)
