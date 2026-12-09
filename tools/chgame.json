@@ -8,5 +8,11 @@
   "license": "MIT",
   "url": "https://github.com/joyrider3774/waternet_embedded",
   "sourceUrl": "https://github.com/joyrider3774/waternet_embedded",
-  "sdcard": "sdcard"
+  "sdcard": "sdcard",
+  "buttons": [
+    {"control": "D-pad", "action": "Move selector"},
+    {"control": "A", "action": "Confirm / rotate or slide"},
+    {"control": "B", "action": "Back / pause"},
+    {"control": "Hold START", "action": "Back to game menu"}
+  ]
 }
